@@ -1,0 +1,60 @@
+.diff-preview h3 {
+  font-size: 1rem;
+  margin-bottom: 16px;
+}
+
+.diff-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.diff-item {
+  background: var(--bg-input);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.diff-item summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px;
+  min-height: var(--touch);
+  cursor: pointer;
+  list-style: none;
+}
+
+.diff-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.diff-action {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+.diff-create { background: rgba(74, 222, 128, 0.15); color: var(--success); }
+.diff-update { background: rgba(61, 214, 198, 0.15); color: var(--accent); }
+.diff-delete { background: rgba(255, 107, 107, 0.15); color: var(--danger); }
+
+.diff-path {
+  font-size: 0.85rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.diff-content {
+  padding: 12px 16px;
+  border-top: 1px solid var(--border);
+  font-size: 0.75rem;
+  line-height: 1.5;
+  max-height: 200px;
+  overflow: auto;
+  color: var(--text-muted);
+}

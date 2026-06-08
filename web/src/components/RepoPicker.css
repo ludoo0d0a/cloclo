@@ -1,0 +1,127 @@
+.repo-picker h3 {
+  font-size: 1rem;
+  margin-bottom: 16px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.repo-search {
+  width: 100%;
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 16px 18px;
+  font-size: 1rem;
+  min-height: var(--touch);
+  margin-bottom: 12px;
+  outline: none;
+}
+
+.repo-search:focus {
+  border-color: var(--accent);
+}
+
+.repo-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 280px;
+  overflow-y: auto;
+}
+
+.repo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: var(--touch);
+  padding: 14px 18px;
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  text-align: left;
+  transition: border-color 0.15s;
+}
+
+.repo-item.selected {
+  border-color: var(--accent);
+  background: var(--accent-glow);
+}
+
+.repo-item-name {
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.repo-private {
+  font-size: 0.75rem;
+  padding: 4px 8px;
+  background: var(--bg-elevated);
+  border-radius: 6px;
+  color: var(--text-muted);
+}
+
+.repo-empty {
+  text-align: center;
+  color: var(--text-muted);
+  padding: 24px;
+}
+
+.repo-selected {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+}
+
+.repo-selected-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.repo-name {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.repo-branch {
+  color: var(--text-muted);
+}
+
+.repo-change {
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.branch-picker {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.branch-picker label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.branch-picker select {
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 16px 18px;
+  min-height: var(--touch);
+  outline: none;
+}
+
+.branch-picker select:focus {
+  border-color: var(--accent);
+}
